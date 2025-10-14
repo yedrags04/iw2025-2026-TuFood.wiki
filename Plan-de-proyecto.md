@@ -64,8 +64,8 @@ operativas de establecimientos de restauración rápida
 
 | Componente         | Tecnología         |
 |--------------------|--------------------|
-| Lenguaje           | Java 17 / 21       |
-| Framework Backend  | Spring Framework 6 |
+| Lenguaje           | Java 25       |
+| Framework Backend  | Spring Boot 3.3.x |
 | Framework UI       | Vaadin 24+         |
 | Persistencia       | _Por definir_        |
 | Seguridad          | _Por definir_        |
