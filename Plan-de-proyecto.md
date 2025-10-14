@@ -50,22 +50,25 @@ operativas de establecimientos de restauración rápida
 
 ## 🎯 Objetivos del Sistema
 
-### Front-Office
-- Carta digital.
-- Toma de pedidos.
-- Múltiples métodos de pago.
+### Front-Office: De Cara al Cliente
+>El módulo de front-office está diseñado para optimizar la experiencia del cliente y agilizar el proceso completo de pedido y pago
+- Carta Digital Interactiva
+- Toma de Pedidos Ágil
+- Cobro Multi-Método
 
-### Back-Office
-- Gestión de pedidos y estados.
-- Configuración dinámica de menús.
-- Análisis de negocio y métricas.
+### Back-Office: Gestión Operativa
+>El back-office proporciona a los propietarios y empleados todas las herramientas necesarias para gestionar eficientemente el negocio
+- Gestión de Pedidos de Clientes
+- Control de Estado de Pedidos
+- Configuración Dinámica de Menús
+- Análisis de Negocio
 
-## 🧰 Stack Tecnológico
+## 🧰 Requisitos Tecnológicos
 
 | Componente         | Tecnología         |
 |--------------------|--------------------|
 | Lenguaje           | Java 25       |
-| Framework Backend  | Spring Boot 3.3.x |
+| Framework          | Spring Framework 6 |
 | Framework UI       | Vaadin 24+         |
 | Persistencia       | _Por definir_        |
 | Seguridad          | _Por definir_        |
@@ -84,7 +87,7 @@ Una tarea se considera **finalizada** cuando:
 
 1. La tarea a sido **probada** por el responsable y revisada por el equipo.
 2. La funcionalidad está **integrada** en la aplicación global y verificada en los dispositivos.
-3. La documentación de la funcionalidad esta integrada en la Wiki junto con las pruebas realizadas.
+3. La documentación de la funcionalidad esta **integrada** en la Wiki junto con las pruebas realizadas.
 
 ## 📅 Hitos del Proyecto
 
