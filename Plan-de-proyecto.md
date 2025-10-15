@@ -28,7 +28,7 @@ El proyecto se gestiona a través de un método ágil, organizando el trabajo en
 | Control de versiones      | Github                     |
 | Seguimiento del proyecto  | Issues y commits en Github |
 | Gestión de dependencias   | Maven                      |
-| Tiempo de reuniones       | _Por definir_                |
+| Tiempo de reuniones       | Diaria: 15 Mins               |
 | Documentación             | Github Wiki                |
 
 
