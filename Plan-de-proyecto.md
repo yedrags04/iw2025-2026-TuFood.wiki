@@ -4,12 +4,12 @@
 
 ## 👥 Integrantes del Proyecto
 
-| Rol / Cargo                                   | Nombre      |
-|-----------------------------------------------|-------------|
-| Desarrollador / Scrum Master                  | _Por definir_ |
-| Administrador de sistemas/ Product Owner / Arquitecto software| Miguel Álvarez |
-| Desarrollador / Product Owner / Diseñador UI  | _Por definir_ |
-| Cliente                                       | Iván Ruiz Rube |
+| Rol / Cargo                                                   | Nombre                   |
+|---------------------------------------------------------------|--------------------------|
+| Scrum Master / Administrador de seguridad                     | Alejandro Jiménez García |
+| Administrador de sistemas/ Product Owner / Arquitecto software| Miguel Álvarez           |
+| Desarrollador / Product Owner / Diseñador UI                  | _Por definir_ |
+| Cliente                                                       | Iván Ruiz Rube           |
 
 
 > Todos los integrantes participan también en **testing** y **validación** de funcionalidades.
