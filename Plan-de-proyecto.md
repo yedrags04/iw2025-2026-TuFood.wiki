@@ -68,7 +68,7 @@ operativas de establecimientos de restauración rápida
 
 | Componente         | Tecnología         |
 |--------------------|--------------------|
-| Lenguaje           | Java 17 / 21       |
+| Lenguaje           | Java 21       |
 | Framework          | Spring Framework 6 |
 | Framework UI       | Vaadin 24+         |
 | Persistencia       | _Por definir_        |
