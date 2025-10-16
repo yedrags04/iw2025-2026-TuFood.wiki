@@ -7,7 +7,7 @@
 | Rol / Cargo                                                   | Nombre                   |
 |---------------------------------------------------------------|--------------------------|
 | Scrum Master / Administrador de seguridad                     | Alejandro Jiménez García |
-| Administrador de sistemas/ Product Owner / Arquitecto software| Miguel Álvarez           |
+| Administrador de sistemas / Product Owner / Arquitecto software | Miguel Álvarez           |
 | Desarrollador  / Diseñador UI                                 | Yedra García Sánchez     |
 | Cliente                                                       | Iván Ruiz Rube           |
 
