@@ -8,7 +8,7 @@
 |---------------------------------------------------------------|--------------------------|
 | Scrum Master / Administrador de seguridad                     | Alejandro Jiménez García |
 | Administrador de sistemas/ Product Owner / Arquitecto software| Miguel Álvarez           |
-| Desarrollador / Product Owner / Diseñador UI                  | Yedra García Sánchez     |
+| Desarrollador  / Diseñador UI                                 | Yedra García Sánchez     |
 | Cliente                                                       | Iván Ruiz Rube           |
 
 
