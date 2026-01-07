@@ -1,2 +1,3 @@
 # 1. Casos de Uso
-<img width="6172" height="6172" alt="image" src="https://github.com/user-attachments/assets/d4412190-4698-4f3a-bc31-070efcf51a9a" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/64b9e99c-8fa1-41dd-ad3a-839f68d313d7" />
+
