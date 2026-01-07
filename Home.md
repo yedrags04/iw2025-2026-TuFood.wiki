@@ -6,6 +6,3 @@ Bienvenido/a al wiki del **Sistema de Gestión para Comida Rápida**.
 - [[Plan de proyecto]]
 - [[Análisis de requisitos]]
 - [[Diseño y construcción]]
-- [[Pruebas]]
-- [[Despliegue y operaciones]]
-
